@@ -1,0 +1,9 @@
+[07:34:47]   ...+30d  quoted=56 noflight=1 failed=3
+[07:37:27]   ...+60d  quoted=113 noflight=1 failed=6
+[07:39:54]   ...+90d  quoted=172 noflight=1 failed=7
+[07:42:19]   ...+120d  quoted=227 noflight=5 failed=8
+[07:45:11]   ...+150d  quoted=257 noflight=33 failed=10
+[07:48:15]   ...+180d  quoted=278 noflight=70 failed=12
+[07:48:15] snapshot 2026-12-13 done in 16.7min: 278 quoted, 70 no-flight, 12 failed (360 rows)
+[07:48:15] snapshot 2026-12-13: retrying 12 failed rows
+[07:49:08] retry done: 10 recovered, 2 confirmed no-flight, 0 still failing
