@@ -7,3 +7,12 @@
 [08:52:17] snapshot 2026-12-16 done in 22.4min: 273 quoted, 72 no-flight, 15 failed (360 rows)
 [08:52:17] snapshot 2026-12-16: retrying 15 failed rows
 [08:53:12] retry done: 13 recovered, 1 confirmed no-flight, 1 still failing
+[23:59:52] resuming snapshot 2026-12-16: 360 rows already present
+[23:59:52]   ...+30d  quoted=0 noflight=0 failed=0
+[23:59:52]   ...+60d  quoted=0 noflight=0 failed=0
+[23:59:52]   ...+90d  quoted=0 noflight=0 failed=0
+[23:59:52]   ...+120d  quoted=0 noflight=0 failed=0
+[23:59:52]   ...+150d  quoted=0 noflight=0 failed=0
+[23:59:52]   ...+180d  quoted=0 noflight=0 failed=0
+[23:59:52] snapshot 2026-12-16 done in 0.0min: 0 quoted, 0 no-flight, 0 failed (0 rows)
+[23:59:52] snapshot 2026-12-16: retrying 1 failed rows
